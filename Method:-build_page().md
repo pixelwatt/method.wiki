@@ -1,4 +1,4 @@
-## `build_page( int $pid = '', bool $archive = false )`
+## `Method_Layout::build_page( int $pid = '', bool $archive = false )`
 
 This method is used to build the layout for a given page or detected archive. At least one of the arguments must be provided for any output.
 
