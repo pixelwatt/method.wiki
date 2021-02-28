@@ -40,4 +40,4 @@ The goal of this class if to consolidate frontend markup and related database qu
 **Other:**
 
 - [build_page()](https://github.com/pixelwatt/method/wiki/Method:-build_page())
-- build_layout()
+- [build_layout()](https://github.com/pixelwatt/method/wiki/Method:-build_layout())
