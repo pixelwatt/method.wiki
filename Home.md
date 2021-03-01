@@ -1,1 +1,5 @@
-Welcome to the Method wiki. This is currently a word in progress, so check back soon if something is missing.
+Welcome to the Method wiki. This is currently a work in progress, so check back soon if something is missing.
+
+Docs:
+[Method_Layout Class Reference](https://github.com/pixelwatt/method/wiki/Method_Layout-Class-Reference)
+[Upgrading Theme Components](https://github.com/pixelwatt/method/wiki/Upgrading-Theme-Components)
