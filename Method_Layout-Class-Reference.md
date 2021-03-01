@@ -29,7 +29,7 @@ The goal of this class if to consolidate frontend markup and related database qu
 
 **Utility Methods:**
 
-- array_to_ul()
+- [array_to_ul()](https://github.com/pixelwatt/method/wiki/Method-Reference:-array_to_ul())
 - array_to_p()
 - format_tags()
 - check_key()
