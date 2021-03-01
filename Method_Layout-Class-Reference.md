@@ -6,11 +6,11 @@ The goal of this class if to consolidate frontend markup and related database qu
 
 **Abstract Methods:**
 
-- set_opts()
-- determine_attributes()
-- build_header()
-- build_footer()
-- build_components()
+- [set_opts()](https://github.com/pixelwatt/method/wiki/Method-Reference:-set_opts())
+- [determine_attributes()](https://github.com/pixelwatt/method/wiki/Method-Reference:-determine_attributes())
+- [build_header()](https://github.com/pixelwatt/method/wiki/Method-Reference:-build_header())
+- [build_footer()](https://github.com/pixelwatt/method/wiki/Method-Reference:-build_header())
+- [build_components()](https://github.com/pixelwatt/method/wiki/Method-Reference:-build_components())
 
 **Post Meta Methods:**
 
@@ -39,5 +39,5 @@ The goal of this class if to consolidate frontend markup and related database qu
 
 **Other:**
 
-- [build_page()](https://github.com/pixelwatt/method/wiki/Method:-build_page())
-- [build_layout()](https://github.com/pixelwatt/method/wiki/Method:-build_layout())
+- [build_page()](https://github.com/pixelwatt/method/wiki/Method-Reference:-build_page())
+- [build_layout()](https://github.com/pixelwatt/method/wiki/Method-Reference:-build_layout())
