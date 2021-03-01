@@ -8,6 +8,8 @@ This is an abstract method that should be included in the theme-specific layout 
 
 To retrieve theme options stored as "method_options":
 
-    protected function set_opts() {
-         $this->opts = get_option( 'method_options' );
-    }
+```php
+protected function set_opts() {
+	$this->opts = get_option( 'method_options' );
+}
+```

@@ -6,8 +6,9 @@ This method is used to build the layout for a given page or detected archive. At
 
 #### Arguments:
 
-* $pid (numeric, optional) - The post ID that you would like to build the page layout for. Defaults to ''
-* $archive (boolean, optional) - Whether or not you are building the layout of an archive. If true, the type of archive is automatically detected.
+_$pid_ (int) (optional) - The post ID that you would like to build the page layout for. Defaults to ''
+
+_$archive_ (bool) (optional) - Whether or not you are building the layout of an archive. If true, the type of archive is automatically detected.
 
 ***
 
@@ -15,5 +16,7 @@ This method is used to build the layout for a given page or detected archive. At
 
 To generate the layout for a page, regardless of template:
 
-    $layout = new MethodThemeLayout;
-    echo $layout->build_page( $post->ID );
+```php
+$layout = new MethodThemeLayout;
+echo $layout->build_page( $post->ID );
+```
