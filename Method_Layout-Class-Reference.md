@@ -8,15 +8,15 @@ The goal of this class if to consolidate frontend markup and related database qu
 
 **Abstract Methods:**
 
-- [set_opts()](Method-Reference:-set_opts())
-- [determine_attributes()](Method-Reference:-determine_attributes())
-- [build_header()](Method-Reference:-build_header())
-- [build_footer()](Method-Reference:-build_header())
-- [build_components()](Method-Reference:-build_components())
+- [set_opts()](https://github.com/pixelwatt/method/wiki/Method-Reference:-set_opts())
+- [determine_attributes()](https://github.com/pixelwatt/method/wiki/Method-Reference:-determine_attributes())
+- [build_header()](https://github.com/pixelwatt/method/wiki/Method-Reference:-build_header())
+- [build_footer()](https://github.com/pixelwatt/method/wiki/Method-Reference:-build_header())
+- [build_components()](https://github.com/pixelwatt/method/wiki/Method-Reference:-build_components())
 
 **Post Meta Methods:**
 
-- [get_meta()](Method-Reference:-get_meta())
+- [get_meta()](https://github.com/pixelwatt/method/wiki/Method-Reference:-get_meta())
 - get_serialized_meta()
 - get_headline()
 - load_meta()
@@ -31,8 +31,8 @@ The goal of this class if to consolidate frontend markup and related database qu
 
 **Utility Methods:**
 
-- [array_to_ul()](Method-Reference:-array_to_ul())
-- [array_to_p()](Method-Reference:-array_to_p())
+- [array_to_ul()](https://github.com/pixelwatt/method/wiki/Method-Reference:-array_to_ul())
+- [array_to_p()](https://github.com/pixelwatt/method/wiki/Method-Reference:-array_to_p())
 - format_tags()
 - check_key()
 - filter_content()
@@ -41,5 +41,5 @@ The goal of this class if to consolidate frontend markup and related database qu
 
 **Other:**
 
-- [build_page()](Method-Reference:-build_page())
-- [build_layout()](Method-Reference:-build_layout())
+- [build_page()](https://github.com/pixelwatt/method/wiki/Method-Reference:-build_page())
+- [build_layout()](https://github.com/pixelwatt/method/wiki/Method-Reference:-build_layout())
