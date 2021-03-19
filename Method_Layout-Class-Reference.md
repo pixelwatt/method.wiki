@@ -42,10 +42,10 @@ The Method_Layout class is a PHP class for building the front-end of your site i
 
 - [get_meta()](https://github.com/pixelwatt/method/wiki/Method-Reference:-get_meta())
 - [get_serialized_meta()](https://github.com/pixelwatt/method/wiki/Method-Reference:-get_serialized_meta())
-- get_headline()
+- [get_headline()](https://github.com/pixelwatt/method/wiki/Method-Reference:-get_headline())
 - get_content()
-- load_meta()
-- unload_meta()
+- [load_meta()](https://github.com/pixelwatt/method/wiki/Method-Reference:-load_meta())
+- [unload_meta()](https://github.com/pixelwatt/method/wiki/Method-Reference:-unload_meta())
 - get_loaded_meta()
 - get_serialized_loaded_meta()
 - get_loaded_headline()

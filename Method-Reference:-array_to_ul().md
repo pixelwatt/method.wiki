@@ -1,4 +1,4 @@
-### `Method_Layout::array_to_ul( $array, $class = '' )`
+### `protected function array_to_ul( $array, $class = '' )`
 
 This method takes an indexed array and builds the HTML for an unordered list, with each array item having its own list item. Please be aware that $array is first passed through the maybe_unserialize() function (to support passing serialized post meta to the method).
 

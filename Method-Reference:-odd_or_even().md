@@ -1,4 +1,4 @@
-### `Method_Layout::odd_or_even( int $i, string $odd_text = 'odd', string $even_text = 'even' )`
+### `protected function odd_or_even( int $i, string $odd_text = 'odd', string $even_text = 'even' )`
 
 This method evaluates a number and returns a value indicating whether it is an odd or even number.
 

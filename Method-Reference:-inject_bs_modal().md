@@ -1,4 +1,4 @@
-### `Method_Layout::inject_bs_modal( array $args )`
+### `protected function inject_bs_modal( array $args )`
 
 This method builds the markup for a Bootstrap 5 modal and injects it into the class $modal property. Arguments are passed as an array.
 

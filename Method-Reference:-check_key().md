@@ -1,4 +1,4 @@
-### `Method_Layout::check_key( $key )`
+### `protected function check_key( $key )`
 
 This method checks to see if a passed value is set and is not empty. If both conditions are met, the method returns _true_. Otherwise, the method returns _false_.
 

@@ -1,4 +1,4 @@
-### `Method_Layout::filter_content( $content )`
+### `protected function filter_content( $content )`
 
 This method applys WordPress' _the\_content_ filter to a passed string (if the passed string is not empty).
 

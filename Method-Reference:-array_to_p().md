@@ -1,4 +1,4 @@
-### `Method_Layout::array_to_p( $array, $class = '', $seperator = '', $show_seperator = false )`
+### `protected function array_to_p( $array, $class = '', $seperator = '', $show_seperator = false )`
 
 This method takes an indexed array and builds a paragraph, with each array item being seperated by line breaks. This can be ideal for formatting certain types of content, such as an street adress, and works well for outputting repeatable text inputs created on the backend with CMB2. 
 
