@@ -3,6 +3,8 @@ Welcome to the Method wiki. This is currently a work in progress, so check back 
 Docs:
 
 - [Method_Layout Class Reference](https://github.com/pixelwatt/method/wiki/Method_Layout-Class-Reference)
+  - [Properties](https://github.com/pixelwatt/method/wiki/Method_Layout-Class-Reference#properties)
+  - [Methods](https://github.com/pixelwatt/method/wiki/Method_Layout-Class-Reference#methods)
 
 Guides:
 

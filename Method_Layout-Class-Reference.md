@@ -41,7 +41,7 @@ The Method_Layout class is a PHP class for building the front-end of your site i
 **Post Meta Methods:**
 
 - [get_meta()](https://github.com/pixelwatt/method/wiki/Method-Reference:-get_meta())
-- get_serialized_meta()
+- [get_serialized_meta()](https://github.com/pixelwatt/method/wiki/Method-Reference:-get_serialized_meta())
 - get_headline()
 - get_content()
 - load_meta()
