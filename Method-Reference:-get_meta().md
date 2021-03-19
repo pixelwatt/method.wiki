@@ -6,8 +6,9 @@ This method allows you to quickly retrieve post meta from the current post. If t
 
 #### Arguments:
 
-_$key_ (string) (required) - The meta key to pull from the $meta property (where all meta for the current post is stored)
-
+- **$key**  
+_(string)_ _(required)_ The meta key to pull from the $meta property (where all meta for the current post is stored)  
+  
 ***
 
 #### Example:

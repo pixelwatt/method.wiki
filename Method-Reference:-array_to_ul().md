@@ -8,10 +8,12 @@ The contents of each array index are passed through esc_html(), and then the for
 
 #### Arguments:
 
-_$array_ (mixed) (required) - An indexed array or serialized indexed array to convert into an unordered list.
-
-_$class_ (string) (optional) - A CSS class for the unordered list.
-
+- **$array**  
+_(mixed)_ _(required)_ An indexed array or serialized indexed array to convert into an unordered list.  
+  
+- **$class**  
+_(string)_ _(optional)_ A CSS class for the unordered list.  
+  
 ***
 
 #### Example:

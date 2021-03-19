@@ -6,10 +6,12 @@ This method is used to build the layout for a given page or detected archive. At
 
 #### Arguments:
 
-_$pid_ (int) (optional) - The post ID that you would like to build the page layout for. Defaults to ''
-
-_$archive_ (bool) (optional) - Whether or not you are building the layout of an archive. If true, the type of archive is automatically detected.
-
+- **$pid**  
+_(int)_ _(optional)_ The post ID that you would like to build the page layout for. Defaults to ''
+  
+- **$archive**  
+_(bool)_ _(optional)_ Whether or not you are building the layout of an archive. If true, the type of archive is automatically detected.
+  
 ***
 
 #### Examples:
