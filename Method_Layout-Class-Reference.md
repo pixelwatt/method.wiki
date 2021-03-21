@@ -58,6 +58,7 @@ The Method_Layout class is a PHP class for building the front-end of your site i
 - get_content_from_option()
 
 **Bootstrap Elements:**
+- [get_bs_icon_svg()](https://github.com/pixelwatt/method/wiki/Method-Reference:-get_bs_icon_svg())
 - [inject_bs_modal()](https://github.com/pixelwatt/method/wiki/Method-Reference:-inject_bs_modal())
 - inject_modal() _(Deprecated)_
 
