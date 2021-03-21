@@ -41,3 +41,7 @@ protected function determine_attributes() {
 	return;
 }
 ```
+
+The function above would register layout components for different pages/archives, as listed below:
+
+![Component Registration](https://robclark.io/method_wiki/method_reference_determine_attributes.png)
