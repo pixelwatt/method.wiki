@@ -6,6 +6,7 @@ Docs:
   - [Properties](https://github.com/pixelwatt/method/wiki/Method_Layout-Class-Reference#properties)
   - [Methods](https://github.com/pixelwatt/method/wiki/Method_Layout-Class-Reference#methods)
 - [Format Tags](https://github.com/pixelwatt/method/wiki/Format-Tags)
+- [Plugin Overrides](https://github.com/pixelwatt/method/wiki/Plugin-Overrides)
 
 Guides:
 
