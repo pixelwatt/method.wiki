@@ -1,27 +1,44 @@
 ## About Method
 
-Method is a theme designed to facilitate custom theme-building at an accellerated pace while maintaining efficiency and performance, using Bootstrap 5 and CMB2.
+Method is a base theme designed to facilitate custom theme-building at an accellerated pace, without sacrificing code efficiency or site performance. The theme uses Twitter's Bootstrap 5 framework as the foundation for building the frontend, while using the CMB2 framework on the backend to provide a workflow for programatically creating and configuring metaboxes for custom post editor options and the theme options page.
 
-When building with this theme, all frontend markup is contained within a layout class, which extends Method's abstract layout class ([Method_Layout](https://github.com/pixelwatt/method/wiki/Method_Layout-Class-Reference), found inside lib/class-method-layout.php). When a page is built using this class, all of the queried post's meta and the site's theme options are stored within properties of the layout class and accessed/reused as needed. By consolidating all frontend code into once place and reusing these arrays of options and post meta, database queries are kept at an absolute mimumum, thus keeping load times for Method-based themes incredibly low, especially when hosted on servers that support object and full-page caching.
+This theme was designed for building fully-customized themes and is not intended to be a turn-key solution. Especially in reguards to the frontend, Method essentially provides you with a blank slate.
 
-To aid in building frontend components, the parent class contains many helpful methods for using post meta and theme options data. Full documentation for Method_Layout can be found on [the wiki](https://github.com/pixelwatt/method/wiki/Method_Layout-Class-Reference).
+This theme is maintained by Rob Clark, and is frequently updated thanks to the awesomeness of [The Bold Agency](https://theboldagency.co), who allows Rob to merge in new enhancements and improvements developed during each new project that the agency takes on. Without Bold, this would be a pretty stagnant project.
 
-## Installation
+## Basic Concepts
 
-First and foremost, it is recommended that you use the [Method Generator](https://github.com/pixelwatt/method-generator) project to create a custom build of the Method theme that is optimized for your specific needs. This tool will create a theme build with correct prefixes, namespaces, and theme information.
+#### Consolidated Frontend Code for Minimized Performance Impact
 
-Once you have created a custom build of the theme, or are content with using the Method theme as-is, follow the instructions below to get your copy of the theme ready for local development.
+All frontend markup for the theme should be contained within the theme's layout class (inc/class-theme-layout.php) and not within the default template files. Instead, template files should simply create create a new layout object and call the build_page() method. 
 
-### Prerequisites
+For example, the template used for displaying single posts would look like this:
 
-Method includes many helpful gulp tasks to help automate development. To use these tasks, you'll need:
-- [Node / NPM](https://nodejs.org/en/)
-- [Gulp (v4.0.0+)](https://gulpjs.com/)
-- [Dart SDK (For Dart SASS)](https://dart.dev/get-dart#automated-installation-and-updates)
+```php
+<?php
+	get_header();
+	$layout = new MethodThemeLayout;
+	echo $layout->build_page( $post->ID );
+	get_footer();
 
-### Installing Dependencies:
+```
 
-1. Navigate to the theme folder in your terminal/command prompt/PowerShell and run the following command to install all of the project’s prerequisites into `./node_modules`:
-`npm install --save-dev`
-2. Once the installation finishes, run the following command to compile your theme's stylesheets and javascript:  `gulp scripts styles`  
-This will generate the theme's theme.css, theme.min.css and scripts.js files.
+While archive templates would look like this:
+
+```php
+<?php
+	get_header();
+	$layout = new MethodThemeLayout;
+	echo $layout->build_page( '', true );
+	get_footer();
+
+```
+
+Markup for generating the frontend should be contained within the theme layout class, inside the build_header(), build_footer(), and build_components() methods, plus any additional methods that you create.
+
+**By consolidating code into a single class, post meta and theme options can be queried once, and then reused as needed by different layout components without the need for additional database queries.**
+
+The Method_Layout class, which the theme layout class extends, also contains serveral helpful methods to efficiently interacting with meta and theme option arrays stored winhin the class, allowing you to write efficient code and never having to directly access the associated class properties. A full list of Method_Layout's properties and methods can be found [here](https://github.com/pixelwatt/method/wiki/Method_Layout-Class-Reference).
+
+#### All Custom Metaboxes Are Programmatically Set
+
