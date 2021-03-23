@@ -1,9 +1,9 @@
-# Method's File Structure
+#+title:  Method's File Structure
 
 Below is a rundown of how the Method theme is organized and structured...
 
 - **assets/**  
-  This is where theme image and compiled javascript assets are stored. Web-ready font files would also be stored under this directory.
+  Theme images and compiled javascript assets are stored here. Web-ready font files would also be stored under this directory.
   - **images/**  
     Images for your theme are stored in this directoy.
   - **js/**  
