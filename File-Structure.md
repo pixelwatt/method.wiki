@@ -1,19 +1,57 @@
 Below is a rundown of how the Method theme is organized and structured...
 
-- `assets`  
-  Theme images and compiled javascript assets are stored here. Web-ready font files would also be stored under this directory.
-  - `images/`  
-    Images for your theme are stored in this directoy.
-  - `js/`  
-    Your theme's compiled javascript file and any additional scripts you need to add should be stored here.
-- `inc/`  
-  Libraries used by Method are stored in subfolders under this directory.
-  - `bootstrap/`
-  - `bootstrap-icons/`
-  - `jarallax/`
-  - `matchHeight/`
-  - `tgm-plugin-activation/`
-  - `wp-bootstrap-navwalker/`
-- `lib/`  
-  The functions.php file for this theme is split out into multiple files stored in this directory.
-  - `admin-customization.php`
+```
+├── assets/  
+│   ├── css  
+│   │   ├── admin-styles.css  
+│   ├── images/
+│   ├── fonts/  			<- add if your theme includes webfonts
+│   ├── js/  
+│   │   ├── scripts.js  	<- compiled via 'gulp scripts'
+│   │   └── scripts.min.js  <- compiled + minified via 'gulp scripts'
+├── inc/
+│   ├── bootstrap/
+│   │   └── ...
+│   ├── bootstrap-icons/
+│   │   └── ...
+│   ├── jarallax/
+│   │   └── ...
+│   ├── matchHeight/
+│   │   └── ...
+│   ├── tgm-plugin-activation/
+│   │   └── ...
+│   └── wp-bootstrap-navwalker/
+│   │   └── ...
+├── lib/  					<- theme functions
+│   ├── admin-customization.php
+│   ├── class-method-layout.php
+│   ├── class-theme-layout.php
+│   ├── cmb2-helper-functions.php
+│   ├── cmb2-metaboxes.php
+│   ├── cmb2-options-loader.php
+│   ├── helper-functions.php
+│   ├── post-types-and-taxonomies.php
+│   ├── theme-customization.php
+│   └── theme-setup.php
+├── .gitignore
+├── .gitlab-ci.yml  
+├── .jshintrc  
+├── 404.php
+├── CHANGELOG
+├── LICENSE
+├── footer.php
+├── front-page.php
+├── functions.php
+├── gulpfile.js
+├── header.php
+├── index.php
+├── login.css
+├── package.json
+├── page.php
+├── screenshot.png
+├── single.php
+├── style.css
+├── theme.css
+├── theme.min.css
+└── theme.scss
+```
