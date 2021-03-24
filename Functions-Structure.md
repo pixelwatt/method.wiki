@@ -1,8 +1,3 @@
----
-PageTitle: Functions.php Structure
-MetaDescription: Here, you'll find a rundown of how the includes for functions.php are seperated out.
----
-
 To prevent the `functions.php` file from becoming an untennable nightmare, its contents have been split into 10 different files, all of which are located under the /lib folder. Each of these files and the content within them is expanded on below:
 
 ----
