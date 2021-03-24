@@ -5,10 +5,10 @@ Below is a rundown of how the Method theme is organized and structured...
 │   ├── css  
 │   │   ├── admin-styles.css  
 │   ├── images/
-│   ├── fonts/  			<- add if your theme includes webfonts
+│   ├── fonts/    <- add if your theme includes webfonts
 │   ├── js/  
-│   │   ├── scripts.js  	<- compiled via 'gulp scripts'
-│   │   └── scripts.min.js  <- compiled + minified via 'gulp scripts'
+│   │   ├── scripts.js    <- compiled via 'gulp scripts'
+│   │   └── scripts.min.js    <- compiled + minified via 'gulp scripts'
 ├── inc/
 │   ├── bootstrap/
 │   │   └── ...
@@ -22,7 +22,7 @@ Below is a rundown of how the Method theme is organized and structured...
 │   │   └── ...
 │   └── wp-bootstrap-navwalker/
 │   │   └── ...
-├── lib/  					<- theme functions
+├── lib/    <- theme functions
 │   ├── admin-customization.php
 │   ├── class-method-layout.php
 │   ├── class-theme-layout.php
@@ -35,7 +35,7 @@ Below is a rundown of how the Method theme is organized and structured...
 │   └── theme-setup.php
 ├── .gitignore
 ├── .gitlab-ci.yml  
-├── .jshintrc  
+├── .jshintrc    <- required for scripts gulp task to work
 ├── 404.php
 ├── CHANGELOG
 ├── LICENSE

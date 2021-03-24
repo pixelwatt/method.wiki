@@ -2,6 +2,32 @@ To prevent the `functions.php` file from becoming an untennable nightmare, its c
 
 ----
 
+### lib/class-method-layout.php
+
+This file contains the Method_Layout class, an abstract class that the theme extends and uses to build out the frontend of the site. This class contains server methods to aid in efficiently building frontend markup and interacting with data. A full reference for Method_Layout can be found [here](https://github.com/pixelwatt/method/wiki/Helper-Functions). In most cases, this file should not be edited.
+
+----
+
+### lib/class-theme-layout.php
+
+This file contains the theme's layout class, which extends the Method_Layout class. Here, you'll find the set_opts(), determine_components(), build_header(), build_footer(), and build_components() methods, which you'll use to build out your site's frontend.
+
+----
+
+### lib/theme-setup.php
+
+This file sets up the theme. This includes:
+* Enabling support for a variety of WordPress features. By default, this includes:
+  * HTML5 markup for the search form, comment form, comment list, galleries, captions, script tags, and style tags.
+  * The WordPress-generated title tag
+  * Post thumbnails
+* Registering nav menu theme locations
+* Registering custom image sizes
+* Enqueuing styles and scripts for use on the frontend of the site.
+* Setting up required theme plugins.
+
+----
+
 ### lib/admin-customization.php
 
 This file contains functions for customizing and optimizing the WordPress dashboard.
@@ -14,15 +40,23 @@ These customizations and optimizations include:
 
 ----
 
-### lib/class-method-layout.php
+### lib/theme-customization.php
 
-This file contains the Method_Layout class, an abstract class that the theme extends and uses to build out the frontend of the site. This class contains server methods to aid in efficiently building frontend markup and interacting with data. A full reference for Method_Layout can be found [here](https://github.com/pixelwatt/method/wiki/Helper-Functions). In most cases, this file should not be edited.
+This file contains code for the theme options page. As with metaboxes, CMB2 is used to create the theme options page and set up it's fields.
+
+Alternatly, you can modify the theme to use Customizer options instead. The process is pretty straight-forward and instructions on how to do this can be found [here](https://github.com/pixelwatt/method/wiki/Use-The-Customizer).
 
 ----
 
-### lib/class-theme-layout.php
+### lib/post-types-and-taxonomies.php
 
-This file contains the theme's layout class, which extends the Method_Layout class. Here, you'll find the set_opts(), determine_components(), build_header(), build_footer(), and build_components() methods, which you'll use to build out your site's frontend.
+Up for breaking some WordPress coding standards? Live on the edge and fill this file with custom post type and taxonomy registrations as needed.
+
+----
+
+### lib/helper-functions.php 
+
+Here you'll find many helpful functions to aid in content and metabox building. See [Helper Functions](https://github.com/pixelwatt/method/wiki/Helper-Functions) for more a detailed reference of these functions.
 
 ----
 
@@ -40,23 +74,4 @@ The file contains all CMB2 metabox registrations, and the sets of options each m
 
 ### lib/cmb2-options-loader.php
 
-
-
-----
-
-### lib/helper-functions.php 
-
-Here you'll find many helpful functions to aid in content and metabox building. See [Helper Functions](https://github.com/pixelwatt/method/wiki/Helper-Functions) for more a detailed reference of these functions.
-
----
-
-### lib/post-types-and-taxonomies.php
-
----
-
-### lib/theme-customization.php
-
----
-
-### lib/theme-setup.php
-
+In this file, you'll find the method_load_cmb2_options() function, where you'll create sets of options to use in your theme's custom metaboxes.
