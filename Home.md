@@ -6,6 +6,7 @@ Welcome to the Method wiki. This is currently a work in progress, so check back 
 - [Installation](https://github.com/pixelwatt/method/wiki/Installation)
 - [Included Libraries](https://github.com/pixelwatt/method/wiki/Libraries)
 - [File Structure Overview](https://github.com/pixelwatt/method/wiki/File-Structure)
+- [Functions.php Structure](https://github.com/pixelwatt/method/wiki/Functions-Structure)
 - [Helper Functions](https://github.com/pixelwatt/method/wiki/Helper-Functions)
 - [Method_Layout Class Reference](https://github.com/pixelwatt/method/wiki/Method_Layout-Class-Reference)
   - [Properties](https://github.com/pixelwatt/method/wiki/Method_Layout-Class-Reference#properties)
