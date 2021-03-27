@@ -12,7 +12,7 @@ _(Ex: "I want \[strong\]this\[/strong\] to be bold.")_
 Similiar to the \[strong\] tag, this tag allows you to italicize portions of text by wrapping the desired text in `[em]...[/em]`.  
 _(Ex: "I want \[em\]this\[/em\] to be italic.")_  
   
-- **\[br\]**  
+- **\[br\]**, **\[mbr\]**, **\[dbr\]**  
 This tags allows you to insert a line break. Use `[br]` for the line break to appear on all devices, `[mbr]` for the line break to only appear on mobile, and `[dbr]` for the break to only appear on desktop.  
 _(Ex: "I want this text on line 1,\[br\]and this text on line 2.")_
 
