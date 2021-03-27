@@ -1,5 +1,17 @@
 To prevent the `functions.php` file from becoming an untennable nightmare, its contents have been split into 10 different files, all of which are located under the /lib folder. Each of these files and the content within them is expanded on below:
 
+**Jump To:**
+* [lib/class-method-layout.php](#libclass-method-layoutphp)
+* [lib/class-theme-layout.php](#libclass-theme-layoutphp)
+* [lib/theme-setup.php](#libtheme-setupphp)
+* [lib/admin-customization.php](#libadmin-customizationphp)
+* [lib/theme-customization.php](#libtheme-customizationphp)
+* [lib/post-types-and-taxonomies.php](#libpost-types-and-taxonomiesphp)
+* [lib/helper-functions.php](#libhelper-functionsphp)
+* [lib/cmb2-helper-functions.php](#libcmb2-helper-functionsphp)
+* [lib/cmb2-metaboxes.php](#libcmb2-metaboxesphp)
+* [lib/cmb2-options-loader.php](#libcmb2-options-loaderphp)
+
 ----
 
 ### lib/class-method-layout.php
