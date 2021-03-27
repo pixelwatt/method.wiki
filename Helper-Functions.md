@@ -1,5 +1,12 @@
 Method contains a number of helper functions, which are detailed below. If using a custom build of the Method theme, the method prefix will instead be whatever prefix you defined in Method Builder's globals file.
 
+**Jump to:**
+* [method_get_class()](#method_get_class-class-)
+* [method_filter_content()](#method_filter_content-content-)
+* [method_check_key()](#method_check_key-key-)
+* [method_get_post_array()](#method_get_post_array-type-none---)
+* [method_get_term_array()](#method_get_term_array-tax-none---)
+
 ***
 
 ### method_get_class( $class )
