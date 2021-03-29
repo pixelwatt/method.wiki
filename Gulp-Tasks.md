@@ -1,4 +1,4 @@
-This theme includes gulp tasks to assist in theme development by automating a number of different tasks.
+This theme includes gulp tasks to assist in theme development by automating a number of different processes.
 
 ***
 
@@ -13,4 +13,5 @@ This task combines core theme javascript files into a single file, assets/js/scr
 * **watch**  
 This task monitors .scss files in the theme and recompiles the main stylesheet (theme.css) if any of the files are modified.
 * **serve**  
-This task sets up a browsersync session.
+This task sets up a browsersync session that automatically refreshes the site when changes to theme files are detected. This requires a web serve to allready be set up. Change the proxy address in gulpfile.js to reflect your local development URL.
+
