@@ -10,4 +10,4 @@ To update Bootstrap...
 
 ## Method_Layout Class
 
-Assuming no local changes need to be merged in, head to the [Releases](https://github.com/pixelwatt/method/releases) page and download the class-method-layout.php file for the latest release. Replace the file with the same name in the theme's root directory with the download file. You should be good to go.
+Assuming no local changes need to be merged in, head to the [Releases](https://github.com/pixelwatt/method/releases) page and download the class-method-layout.php file for the latest release. Replace the file with the same name in the theme's /lib directory with the download file. You should be good to go.
