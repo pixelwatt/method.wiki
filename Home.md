@@ -1,4 +1,4 @@
-Welcome to the Method wiki. This is currently a work in progress, so check back soon if something is missing.
+**Welcome to the Method wiki. This is currently a work in progress, so some documentation may be missing.**
 
 ## Getting Started:
 
